@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Valisoa 👋
 
-<!--
-**valisoa01/valisoa01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 💻 Backend Developer (Node.js, Express, PostgreSQL)
+- ⚡ Building real-world applications
+- 🎯 Focus: scalability, clean architecture, APIs
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
+- JavaScript / TypeScript
+- Node.js / Express
+- PostgreSQL
+- React (basic)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured Projects
+- 🔗 API Authentication System (JWT + OAuth)
+- 🔗 Real-time Chat App (Socket.IO)
+- 🔗 Marketplace Platform (in progress)
+
+## 📈 Goals
+- Contribute to open source
+- Master backend architecture
+- Build production-ready systems
